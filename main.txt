@@ -9,3 +9,4 @@ Developujemy o 15-tej.
 master of develop
 Linia dopisana na GitHub.
 Druga linia dopisana na GitHub.
+Trzecia linia dopisana na GitHub.
